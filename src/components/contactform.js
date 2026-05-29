@@ -52,7 +52,7 @@ const ContactForm = () => {
       [e.target.name]: e.target.value,
     });
 
-    // Clear error while typing
+    
     setErrors({
       ...errors,
       [e.target.name]: "",
