@@ -1,5 +1,4 @@
 import styled from "styled-components";
-import web3 from "web3";
 
 export const FormContainer = styled.div`
   max-width: 400px;
